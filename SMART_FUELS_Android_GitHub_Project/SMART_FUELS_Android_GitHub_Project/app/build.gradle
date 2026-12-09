@@ -4,12 +4,12 @@ plugins {
 }
 
 android {
-    namespace 'in.smartfuels.app'
+    namespace 'com.smartfuels.app'
     compileSdk 35
 
     defaultConfig {
         buildConfigField 'String', 'WEB_APP_URL', '"https://script.google.com/macros/s/AKfycbxO9hmK5je19A3FuCUu4Z756fAm3x0FY1NBiVmcEafsn0I3-H-gzrbBnEggDUqih_oYow/exec"'
-        applicationId 'in.smartfuels.app'
+        applicationId 'com.smartfuels.app'
         minSdk 23
         targetSdk 35
         versionCode 1
